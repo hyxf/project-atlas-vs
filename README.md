@@ -4,13 +4,21 @@ Project Atlas 是一款用于管理本地项目、Git 仓库和开发素材的 V
 
 ## 目录
 
-- [快速开始](#快速开始)
-- [项目与仓库](#项目与仓库)
-- [AICode 上下文](#aicode-上下文)
-- [模板与提示词](#模板与提示词)
-- [Git 与发布工具](#git-与发布工具)
-- [数据、安全与更新](#数据安全与更新)
-- [本地开发与发布](#本地开发与发布)
+- [Project Atlas for VS Code](#project-atlas-for-vs-code)
+  - [目录](#目录)
+  - [快速开始](#快速开始)
+  - [项目与仓库](#项目与仓库)
+    - [本地项目](#本地项目)
+    - [Git Repositories](#git-repositories)
+    - [GitHub Repositories](#github-repositories)
+    - [VS Code 全局代理](#vs-code-全局代理)
+    - [npm packages](#npm-packages)
+  - [AICode 上下文](#aicode-上下文)
+  - [模板与提示词](#模板与提示词)
+  - [Git 与发布工具](#git-与发布工具)
+  - [数据、安全与更新](#数据安全与更新)
+  - [本地开发与发布](#本地开发与发布)
+  - [许可证](#许可证)
 
 ## 快速开始
 
@@ -172,7 +180,7 @@ pnpm test
 
 推送与 `package.json` 版本对应的 `v*` 标签（例如 `0.5.0` 对应 `v0.5.0`）会触发 GitHub Actions：安装依赖、运行检查、构建 VSIX、创建 GitHub Release，并生成稳定更新元数据。首次配置升级服务时，请在仓库 **Settings → Pages** 将发布源设置为 **GitHub Actions**。
 
-Marketplace 发布需要仓库 Actions secret `VSCE_PAT`，并应仅在授权发布流程中使用。若要强制旧版本升级，可设置 Actions variable `PROJECT_ATLAS_MINIMUM_SUPPORTED_VERSION` 为最低受支持扩展版本。
+Marketplace 发布需要仓库 Actions secret `VSCE_PAT`，并应仅在授权发布流程中使用。若要强制旧版本升级，可设置 Actions variable `PROJECT_ATLAS_MINIMUM_SUPPORTED_VERSION` 为最低受支持扩展版本.。
 
 ## 许可证
 
