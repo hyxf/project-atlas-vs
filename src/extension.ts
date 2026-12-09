@@ -40,7 +40,7 @@ export async function activate(context: vscode.ExtensionContext): Promise<void> 
     activateTemplates(context);
     activateAiPrompts(context);
     activateTemplateBackup(context);
-    activateUpdateFeature(context);
+    await activateUpdateFeature(context);
     activateNpmPackages(context);
     activateProxyStatusBar(context);
     const handlers: Record<string, (...args: unknown[]) => unknown> = {

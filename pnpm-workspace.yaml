@@ -1,2 +1,4 @@
 allowBuilds:
     '@vscode/vsce-sign': true
+minimumReleaseAgeExclude:
+    - '@hyxf/vs-update@0.0.3'
